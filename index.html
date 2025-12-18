@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Lingkungan Sehat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HALAMAN LOGIN -->
+<div class="container" id="loginPage">
+    <h1 class="title green">
+        LINGKUNGAN SEHAT<br>
+        CERMINAN HATI
+    </h1>
+
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+
+    <button onclick="login()">Login</button>
+</div>
+
+<!-- HALAMAN UTAMA -->
+<div class="container hidden" id="homePage">
+    <h1 class="title">Produk Alat Kebersihan</h1>
+
+    <!-- GAMBAR ALAT KEBERSIHAN -->
+    <img src="https://via.placeholder.com/360x220?text=Alat+Kebersihan"
+         alt="Alat Kebersihan"
+         class="product-image">
+
+    <!-- DESKRIPSI EDUKASI SOSIAL -->
+    <p class="description">
+        Menjaga kebersihan lingkungan merupakan tanggung jawab bersama.
+        Melalui pemanfaatan <b>teknologi Artificial Intelligence (AI)</b>,
+        klasifikasi lingkungan dapat membantu masyarakat memahami kondisi
+        kebersihan di sekitarnya. Edukasi sosial ini mendorong penggunaan
+        alat kebersihan yang tepat untuk mengurangi sampah, mencegah
+        pencemaran, serta menciptakan lingkungan yang sehat, bersih,
+        dan berkelanjutan bagi semua.
+    </p>
+
+    <button class="logout" onclick="logout()">Logout</button>
+</div>
+
+<!-- HALAMAN LOGOUT -->
+<div class="container hidden" id="logoutPage">
+    <h1 class="title">Anda Telah Logout</h1>
+    <p class="description">
+        Terima kasih telah berpartisipasi dalam menjaga kebersihan dan
+        kesehatan lingkungan 🌱
+    </p>
+    <button onclick="backToLogin()">Login Kembali</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
